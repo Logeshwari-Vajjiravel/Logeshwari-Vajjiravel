@@ -47,7 +47,7 @@
 
 - B.E. Computer Science and Engineering  
   Panimalar Engineering College (2024–2028)  
-  CGPA: 8.21 (First two semesters)
+  CGPA: 8.5
 
 <h2> 🤳 Connect with me</h2>
 
