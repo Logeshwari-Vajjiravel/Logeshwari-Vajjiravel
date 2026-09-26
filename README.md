@@ -20,12 +20,21 @@
   - SaaS platform enabling small Indian businesses to generate culturally-relevant marketing content in local languages with voice input, templates, and analytics.
   - Tech Stack: ReactJS, TailwindCSS, FastAPI, Node.js, Hugging Face, MongoDB, PostgreSQL, AWS/GCP  
   - 🔗 <a href="https://github.com/Logeshwari-Vajjiravel/mand-ai">GitHub Repository</a>
-
 - <b>Movie Ticket Reservation System</b>
   - Web-based application for browsing movies, selecting theatres and showtimes, checking real-time seat availability, and booking tickets online.
   - Demonstrates DBMS concepts including data modeling, CRUD operations, and validation.
   - Tech Stack: HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Mongoose  
   - 🔗 <a href="https://github.com/Logeshwari-Vajjiravel/Movie-ticket-reservation---MongoDB">GitHub Repository</a>
+- <b>ResolveIQ — Multi-Agent Customer Complaint Intelligence Platform</b>
+  - Developed a multi-agent AI platform to analyze customer complaints using intent, sentiment, severity, customer context, and historical cases.
+  - Implemented RAG-based retrieval to ground AI-generated resolution recommendations in policies, SLAs, FAQs, and customer data.
+  - Built an agentic workflow for investigation, policy reasoning, resolution recommendation, escalation, and complaint clustering to identify recurring operational issues.
+  - 🔗 <a href="https://github.com/Logeshwari-Vajjiravel/resolveIQ">GitHub Repository</a>
+- <b>Landslide Detection ML Pipeline + Alert Dashboard</b>
+  - Built an ML model to predict landslide risk using environmental and sensor data.
+  -  Developed a Streamlit dashboard with manual, CSV, and live simulation modes.
+  -  Implemented risk alerts, model evaluation, and visualizations including ROC curves and confusion matrix.  
+  - 🔗 <a href="https://github.com/Logeshwari-Vajjiravel/landslide_project">GitHub Repository</a>
 
 <h2>🛠️ Skills</h2>
 
