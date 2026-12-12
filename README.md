@@ -44,13 +44,6 @@
 - <b>Databases & Tools:</b> MongoDB, MySQL, VS Code  
 - <b>Coursework:</b> Machine Learning, DBMS, Object-Oriented Programming
 
-<h2>🏆 Achievements</h2>
-
-- Winner — Ignite Pitch Hackathon 2025 (Powered by EUREKA), Panimalar Engineering College  
-- Secured 7th place among 620 participants at the 8th International Conference (PECTEAM 2025)  
-- Recognised for “Sustainable Fashion” project at college-level Ignite Pitch Hackathon  
-- Member of UI-NIQUE Automators  
-- Participant — TEDx Talk Live Competition
 
 <h2>🎓 Education</h2>
 
