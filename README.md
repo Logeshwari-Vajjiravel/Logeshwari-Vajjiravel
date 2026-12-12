@@ -1,6 +1,6 @@
 <h1>Hi, I'm Logeshwari! 👋 <br/>
 <a href="https://github.com/Logeshwari-Vajjiravel">Computer Science Student</a>,
-<a href="https://www.linkedin.com/in/logeshwari-vajjiravel/">ML & Full-Stack Enthusiast</a>
+<a href="https://www.linkedin.com/in/logeshwari-vajjiravel/">ML Enthusiast</a>
 </h1>
 
 <h2>👩‍💻 Projects</h2>
